@@ -1,1 +1,1 @@
-# christianduo.github.io
+# duoinchrist-afk.github.io
